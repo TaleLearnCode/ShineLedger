@@ -1,0 +1,46 @@
+name: Build CI
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore
+
+      - name: Build
+        run: dotnet build --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test --configuration Release --no-build --verbosity normal --logger "trx;LogFileName=test-results.trx"
+
+      - name: Test Report
+        if: success() || failure()
+        uses: dorny/test-reporter@v1
+        with:
+          name: .NET Test Results
+          path: '**/test-results.trx'
+          reporter: 'dotnet trx'
+
+      - name: Generate coverage report
+        run: dotnet test --configuration Release --no-build /p:CollectCoverage=true /p:CoverageFormat=cobertura /p:CoverageThreshold=70
+
+      - name: Code Coverage Report
+        uses: irongut/CodeCoverage-Badge-Action@v1
+        with:
+          filename: '**/coverage.cobertura.xml'
+          label: Code Coverage
+          repository: ${{ github.repository }}
