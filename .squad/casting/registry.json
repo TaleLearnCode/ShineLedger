@@ -1,0 +1,60 @@
+{
+  "agents": [
+    {
+      "persistent_name": "holden",
+      "universe": "expanse",
+      "role": "Lead / Solutions Architect",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "naomi",
+      "universe": "expanse",
+      "role": "Backend Engineer",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "bobbie",
+      "universe": "expanse",
+      "role": "DevOps / Infrastructure Engineer",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "avasarala",
+      "universe": "expanse",
+      "role": "API Architect & Cloud Authority",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "amos",
+      "universe": "expanse",
+      "role": "AI & Integration Engineer",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "murtry",
+      "universe": "expanse",
+      "role": "QA Engineer",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "drummer",
+      "universe": "expanse",
+      "role": "Data Engineer",
+      "created_at": "2026-04-19T00:30:00Z",
+      "legacy_named": false,
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "universe_allowlist": ["expanse"],
+  "capacity_soft_limit": 10,
+  "casting_enabled": true
+}
