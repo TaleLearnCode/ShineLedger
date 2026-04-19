@@ -55,6 +55,30 @@
       "created_at": "2026-04-19T00:30:00Z",
       "legacy_named": false,
       "status": "active"
+    },
+    {
+      "persistent_name": "clarissa",
+      "universe": "expanse",
+      "role": "Product Designer",
+      "created_at": "2026-04-19T00:48:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "anna",
+      "universe": "expanse",
+      "role": "Technical Writer",
+      "created_at": "2026-04-19T00:48:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    {
+      "persistent_name": "cotyar",
+      "universe": "expanse",
+      "role": "Business Analyst",
+      "created_at": "2026-04-19T00:48:00Z",
+      "legacy_named": false,
+      "status": "active"
     }
   ]
 }

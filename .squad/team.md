@@ -17,8 +17,11 @@
 | Bobbie | DevOps / Infrastructure Engineer | ⚙️ | Active |
 | Avasarala | API Architect & Cloud Authority | 📡 | Active |
 | Amos | AI & Integration Engineer | 🤖 | Active |
-| Murtry | QA Engineer | 🧪 | Active |
 | Drummer | Data Engineer | 📊 | Active |
+| Murtry | QA Engineer | 🧪 | Active |
+| Clarissa | Product Designer | 🎨 | Active |
+| Anna | Technical Writer | 📝 | Active |
+| Cotyar | Business Analyst | 📋 | Active |
 | Scribe | Session Logger | 📋 | Active |
 | Ralph | Work Monitor | 🔄 | Active |
 

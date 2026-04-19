@@ -13,6 +13,9 @@ How to decide who handles what.
 | AI orchestration, Azure OpenAI, Vision, prompts | Amos | Build AI service, design prompts, integrate Vision API, handle resilience |
 | Event schemas, analytics pipelines, Cosmos DB, telemetry | Drummer | Design event families, build analytics workers, set up time-series aggregation |
 | Testing, contract validation, integration tests | Murtry | Write contract tests, integration test suites, performance baselines, failure injection |
+| UX design, wireframes, user flows, interaction patterns | Clarissa | Design user flows, create wireframes, design photo workflows, define design tokens |
+| Documentation, PRD, onboarding, runbooks, API guides | Anna | Write PRD, API docs, onboarding guides, deployment runbooks, troubleshooting guides |
+| Requirements, user stories, acceptance criteria, grooming | Cotyar | Elicit requirements, map user stories, define acceptance criteria, groom backlog |
 | Work queue monitoring, backlog triage, assignment | Ralph | Scan GitHub for untriaged issues, route assigned issues, monitor work progress |
 | Code review | Holden (architecture), Murtry (quality) | Architecture review: Holden. QA sign-off: Murtry. |
 | Scope & decisions | Holden | Technical trade-offs, architecture decisions, escalations |
